@@ -10,18 +10,18 @@
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
   },
   "dependencies": {
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "@codemirror/view": "^6.23.0",
-    "@codemirror/state": "^6.4.1",
-    "@codemirror/language": "^6.10.1",
-    "@codemirror/commands": "^6.3.3",
     "@codemirror/autocomplete": "^6.12.0",
+    "@codemirror/commands": "^6.3.3",
+    "@codemirror/language": "^6.10.1",
     "@codemirror/lint": "^6.4.2",
+    "@codemirror/state": "^6.4.1",
+    "@codemirror/view": "^6.23.0",
     "@lezer/highlight": "^1.2.0",
     "@supabase/supabase-js": "^2.39.0",
-    "workbox-window": "^7.0.0",
-    "idb": "^8.0.0"
+    "idb": "^8.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "workbox-window": "^7.0.0"
   },
   "devDependencies": {
     "@types/react": "^18.3.3",
@@ -29,6 +29,7 @@
     "@typescript-eslint/eslint-plugin": "^7.2.0",
     "@typescript-eslint/parser": "^7.2.0",
     "@vite-pwa/assets-generator": "^0.2.4",
+    "@vitejs/plugin-react": "^4.7.0",
     "autoprefixer": "^10.4.19",
     "eslint": "^8.57.0",
     "eslint-plugin-react-hooks": "^4.6.0",
